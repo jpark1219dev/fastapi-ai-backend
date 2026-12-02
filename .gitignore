@@ -1,0 +1,17 @@
+# Environments
+.env
+.venv
+
+# Python Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Deployment
+lambda_package/
+lambda-deploy.zip
+requirements.txt
+
+# uv
+uv.lock
