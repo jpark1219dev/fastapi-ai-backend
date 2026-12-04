@@ -5,6 +5,7 @@ Package	List and Purposes
 - pytest:   Runs automated tests
 - httpx:    Sends HTTP requests for testing
 - ruff: Python linting and formatting
+- msal: Microsoft OAuth authentication
 
 Starting app
 - run project with "uv run uvicorn app.main:app"
